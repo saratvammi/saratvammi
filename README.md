@@ -30,7 +30,9 @@ I am an incoming Applied Computing (Machine Learning) PhD applicant for Fall 202
 ---
 
 ### Tools
-Python · PyTorch · scikit-learn · XGBoost · SHAP · Pandas · SQL · Flower (federated learning) · Streamlit · Git
+**Using now:** Python · Pandas · Matplotlib · scikit-learn · Google Colab · Streamlit · GitHub
+
+**Learning next:** PyTorch · XGBoost · SHAP · Flower
 
 ---
 
