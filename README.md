@@ -20,7 +20,7 @@ I am an incoming Applied Computing (Machine Learning) PhD applicant for Fall 202
 
 | Project | Area |
 |---------|------|
-| **VulnPulse** — Leakage-free forecasting of CVE disclosures and exploitation (NVD + CISA KEV) | Cybersecurity ML |
+| **[VulnPulse](https://github.com/saratvammi/VulnPulse)**: Ranking software vulnerabilities by risk of attack ([live demo](https://vulnpulse-sarat.streamlit.app)) | Cybersecurity ML |
 | **MedShield-FL** — Privacy-preserving federated learning for patient health prediction | AI & Healthcare |
 | **IoMT-Sentinel** — Intrusion detection for the Internet of Medical Things | Healthcare Cybersecurity |
 | **MedDeepGuard** — Detecting tampered and deepfake medical images | Medical Imaging Forensics |
